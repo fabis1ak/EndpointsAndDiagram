@@ -1,0 +1,6 @@
+@EndpointsAndDiagram_HostAddress = http://localhost:5057
+
+GET {{EndpointsAndDiagram_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
